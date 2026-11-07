@@ -12,7 +12,7 @@ tags:
   - docker
 ---
 
-A couple of days ago, I had to work with a very simple _PHP Slim_ web application setup that was totally containerized with Docker. I managed it to make it work by means of a Nginx Docker container, a PHP-FPM container, and the Slim app container. All was working good when I started to struggle with a _docker compose build_ problem when attempting to install my PHP dependencies using Composer, inside of the Dockerfile’s container building steps (these are the steps executed when you run a _dockercompose build_). I decided to share with you this issue and a couple of workarounds you can apply when facing it, with a simple yet practical example.
+A couple of days ago, I had to work with a very simple _PHP Slim_ web application setup that was totally containerized with Docker. I managed it to make it work by means of a Nginx Docker container, a PHP-FPM container, and the Slim app container. All was working good when I started https://kevinboone.me/clh_xargs.htmlto struggle with a _docker compose build_ problem when attempting to install my PHP dependencies using Composer, inside of the Dockerfile’s container building steps (these are the steps executed when you run a _dockercompose build_). I decided to share with you this issue and a couple of workarounds you can apply when facing it, with a simple yet practical example.
 
 ## Basic project setup example
 

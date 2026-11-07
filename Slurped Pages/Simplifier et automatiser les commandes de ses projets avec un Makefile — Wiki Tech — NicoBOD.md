@@ -17,11 +17,11 @@ Résumé
 
 Bien que conçu à l'origine pour compiler du code C, **Make** est un formidable outil pour regrouper, documenter et automatiser toutes les commandes récurrentes de vos projets (lancement de conteneurs Docker, exécution de tests, déploiement...). Fini les fichiers `readme.md` avec des commandes de trois lignes à copier-coller : un simple `make start` suffit !
 
-|Propriété|Valeur|
-|---|---|
-|Difficulté|Débutant|
-|OS / Environnement|Linux, macOS, WSL|
-|Dernière mise à jour|2026-06-23|
+| Propriété            | Valeur            |
+| -------------------- | ----------------- |
+| Difficulté           | Débutant          |
+| OS / Environnement   | Linux, macOS, WSL |
+| Dernière mise à jour | 2026-06-23        |
 
 ## Contexte[¶](https://wiki.bodaine.fr/automatisation/simplifier-automatiser-commandes-projets-makefile/?h=make#contexte "Permanent link")
 
