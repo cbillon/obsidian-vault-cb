@@ -16,11 +16,11 @@ Résumé
 
 Ce guide documente la migration d'une instance Moodle en production (historiquement sous image Bitnami obsolète) vers une image Docker personnalisée, sécurisée et sans état (_stateless_) basée sur l'image Apache/PHP officielle. Il détaille également l'intégration de cette pile autonome dans l'interface de Coolify, la mise à niveau de la base de données vers MariaDB 12, l'installation sécurisée de plugins personnalisés via le processus de build, ainsi que les erreurs courantes à éviter.
 
-|Propriété|Valeur|
-|---|---|
-|Difficulté|Intermédiaire|
-|OS / Environnement|Debian 13 (Trixie) / Coolify v4|
-|Dernière mise à jour|2026-06-24|
+| Propriété            | Valeur                          |
+| -------------------- | ------------------------------- |
+| Difficulté           | Intermédiaire                   |
+| OS / Environnement   | Debian 13 (Trixie) / Coolify v4 |
+| Dernière mise à jour | 2026-06-24                      |
 
 ---
 

@@ -1,0 +1,42 @@
+---
+link: https://github.com/tmux/tmux/wiki
+site: GitHub
+excerpt: tmux source code. Contribute to tmux/tmux development by creating an account on GitHub.
+twitter: https://twitter.com/@github
+slurped: 2026-11-25T19:06
+title: Home
+tags:
+  - tmux
+---
+
+![](https://github.com/tmux/tmux/raw/master/logo/tmux-logo-medium.png?raw=true)
+
+### Welcome to tmux!
+
+[](https://github.com/tmux/tmux/wiki#welcome-to-tmux)
+
+tmux is a terminal multiplexer. It lets you switch easily between several programs in one terminal, detach them (they keep running in the background) and reattach them to a different terminal.
+
+**Download [tmux 3.8 here](https://github.com/tmux/tmux/releases/download/3.8/tmux-3.8.tar.gz)** ([changes in this version](https://raw.githubusercontent.com/tmux/tmux/3.8/CHANGES)).
+
+See:
+
+- the [getting started guide](https://github.com/tmux/tmux/wiki/Getting-Started);
+    
+- [how to install tmux](https://github.com/tmux/tmux/wiki/Installing);
+    
+- the [tmux(1) manual page](http://man.openbsd.org/OpenBSD-current/man1/tmux.1);
+    
+- and the [README](https://github.com/tmux/tmux/blob/master/.github/README.md).
+    
+
+For help and support:
+
+- the [FAQ](https://github.com/tmux/tmux/wiki/FAQ);
+    
+- the [tmux-users@googlegroups.com mailing list](mailto:tmux-users@googlegroups.com).
+    
+
+Report bugs by [opening an issue](https://github.com/tmux/tmux/issues). Notes on tmux development and ideas for contributions are [here](https://github.com/tmux/tmux/wiki/Contributing).
+
+tmux merchandise 👕 is available [from Commit Goods](https://commitgoods.com/collections/tmux) - purchases help support the tmux project. Or you can [donate to tmux through GitHub](https://github.com/sponsors/tmux).

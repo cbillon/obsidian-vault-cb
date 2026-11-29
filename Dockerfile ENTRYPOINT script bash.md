@@ -10,8 +10,8 @@ Une pratique commune est d’utiliser un script shell en tant qu’ENTRYPOINT, q
 
 Dans ce cas, le Dockerfile spécifie :
 
-Une instruction ENTRYPOINT associée à un script shell
-Une instruction CMD, passée en arguments de l’entrypoint
+. Une instruction ENTRYPOINT associée à un script shell
+. Une instruction CMD, passée en arguments de l’entrypoint
 L’entrypoint est exécuté par un shell comme /bin/sh ou /bin/bash. C’est le premier processus exécuté dans le conteneur, il a donc le PID 1.
 
 Traditionnellement, ce script lance le service désigné par CMD.
@@ -24,7 +24,7 @@ Le processus désigné par CMD ne reçoit donc jamais les signaux qui sont envoy
 Comment faire ?
 
 Utiliser exec
-Le comportement désiré serait d’exécuter les instruction de l’entrypoint, puis de remplacer l’entrypoint par son processus enfant. C’est exactement le but de la commande exec.
+Le comportement désiré serait d’exécuter les instructions de l’entrypoint, puis de remplacer l’entrypoint par son processus enfant. C’est exactement le but de la commande exec.
 
 On remplace l’entrypoint par :
 
