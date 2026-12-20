@@ -112,6 +112,6 @@ Checking them one by one was impossible with the technology of the time. The Eni
 
 ## Your turn
 
-That's the whole machine. Head back to [the machine](https://raemond.com/enigma/machine.html) to set one up, using everything on this page: choose and order the rotors, set their rings, plug in the cables, and turn them to a starting position. Then type a message, and send the code to a friend. As long as they set up their machine the same way, the lamps will spell out what you wrote. There's also a message from Bletchley Park waiting there to be decoded.
+That's the whole machine. Head back to [the machine](https://raemond.com/enigma/machine.html) to set one up, using everything on this page: choose and order the rotors, set their rings, plug in the cables, and turn them to a starting position. Then type a message, and send the code to a friend. As long as they set up their machine the same way, the lamps will spell out what you wrote. There's also a message from Bletchley Park waiting there to be decoded.la
 
 [Open the machine →](https://raemond.com/enigma/machine.html)
