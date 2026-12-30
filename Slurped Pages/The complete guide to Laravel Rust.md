@@ -74,7 +74,7 @@ On the backend, the stakes are even higher. Authentication, CSRF protection, enc
 
 With Laravel Rust, you build on an open-source foundation maintained by people you trust, with a full set of tested tools already wired together. Every app shares the same layout and conventions, which is the same reason Laravel became so successful in the first place.
 
-A strict compiler plus batteries-included conventions is the sweet spot for both humans and coding agents. The framework gives everyone one obvious place to put routes, models, migrations, jobs, and tests, and the Rust compiler rejects broken queries, missing authorization checks, and leaked password hashes before the binary ever builds.
+A strict compiler plus batteries-included conventions is the sweet spot for both humans and coding agents. The framework gives everyone one obvious place to put routes, models, migrations, jobs, and tests, and the Rust compiler rejects broken queries, missing authorization https://blog.kimi.ovh/p/introduction-to-deep-learning/checks, and leaked password hashes before the binary ever builds.
 
 In PHP each slow database or API call holds a full worker process until it finishes, while Laravel Rust on Axum and Tokio yields waiting tasks so the same threads keep serving other requests.Laravel Rust (Axum + Tokio async)Laravel PHP (process per request)Incoming HTTPrequestPHP-FPM worker bootsappWaits on DB or AIAPI callWorker blocked untilresponse arrivesIncoming HTTPrequestCompiled binary inmemoryAwaits DB or AI APIcallThread servesthousands of othertasks
 
